@@ -1,0 +1,504 @@
+{
+  "name": "@pixi-essentials/transformer",
+  "entries": [
+    {
+      "version": "3.0.4",
+      "tag": "@pixi-essentials/transformer_v3.0.4",
+      "date": "Fri, 06 Oct 2023 02:33:43 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Change preprendTransform visiblity to protected"
+          }
+        ]
+      }
+    },
+    {
+      "version": "3.0.2",
+      "tag": "@pixi-essentials/transformer_v3.0.2",
+      "date": "Mon, 03 Jul 2023 13:17:51 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Drop @pixi/interaction import for forward compatibility"
+          },
+          {
+            "comment": "Handle pointerup events outside of handles to prevent sticky buttons issue (@SampsaKaskela)"
+          }
+        ]
+      }
+    },
+    {
+      "version": "3.0.1",
+      "tag": "@pixi-essentials/transformer_v3.0.1",
+      "date": "Sun, 16 Apr 2023 20:43:53 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Use globalpointermove instead of pointermove for PixiJS 7 compatibility (requires 7.2.0) (@rnike)"
+          }
+        ]
+      }
+    },
+    {
+      "version": "3.0.0",
+      "tag": "@pixi-essentials/transformer_v3.0.0",
+      "date": "Sun, 05 Mar 2023 03:28:18 GMT",
+      "comments": {
+        "major": [
+          {
+            "comment": "Upgrade to PixiJS 7"
+          }
+        ],
+        "dependency": [
+          {
+            "comment": "Updating dependency \"@pixi-essentials/bounds\" from `~2.1.1` to `~3.0.0`"
+          },
+          {
+            "comment": "Updating dependency \"@pixi-essentials/object-pool\" from `~0.1.0` to `~1.0.0`"
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.5.6",
+      "tag": "@pixi-essentials/transformer_v2.5.6",
+      "date": "Sat, 21 May 2022 23:41:14 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Fix transformer handles on mobile"
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.5.5",
+      "tag": "@pixi-essentials/transformer_v2.5.5",
+      "date": "Tue, 07 Sep 2021 01:18:24 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "New lockAspectRatio feature"
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.5.4",
+      "tag": "@pixi-essentials/transformer_v2.5.4",
+      "date": "Fri, 30 Jul 2021 18:24:29 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Fix type declarations not generated for 2.5.3"
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.5.3",
+      "tag": "@pixi-essentials/transformer_v2.5.3",
+      "date": "Fri, 30 Jul 2021 18:00:26 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Support for passing the stage for listening to pointermove events. This is useful when you're using the new EventSystem or moveWhenInside optimization with the interaction manager."
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.5.2",
+      "tag": "@pixi-essentials/transformer_v2.5.2",
+      "date": "Sun, 18 Jul 2021 02:26:58 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Fix transformer blocking pointermove events even when the user is not editing the transform group"
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.5.1",
+      "tag": "@pixi-essentials/transformer_v2.5.1",
+      "date": "Sat, 17 Jul 2021 20:49:05 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Fix issues with cursors and handle hit-testing when using projection transforms"
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.5.0",
+      "tag": "@pixi-essentials/transformer_v2.5.0",
+      "date": "Sun, 11 Jul 2021 20:57:07 GMT",
+      "comments": {
+        "minor": [
+          {
+            "comment": "Add new \"cursors\" option, allowing custom cursors for box-rotation/box-scaling areas."
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.4.0",
+      "tag": "@pixi-essentials/transformer_v2.4.0",
+      "date": "Sun, 27 Jun 2021 23:47:01 GMT",
+      "comments": {
+        "minor": [
+          {
+            "comment": "New \"cursors\" option for custom CSS cursors for box rotation/scaling areas"
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.3.3",
+      "tag": "@pixi-essentials/transformer_v2.3.3",
+      "date": "Sun, 16 May 2021 01:04:10 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Fix last release that wasn't built before releasing"
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.3.2",
+      "tag": "@pixi-essentials/transformer_v2.3.2",
+      "date": "Sun, 16 May 2021 01:00:19 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Add boundingBoxes=\"none\" option to not draw anything visible in the wireframe at all"
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.3.1",
+      "tag": "@pixi-essentials/transformer_v2.3.1",
+      "date": "Mon, 10 May 2021 01:32:07 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Add `boundingBoxes` option, where \"groupOnly\" won't draw the bounding boxes for individual items"
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.3.0",
+      "tag": "@pixi-essentials/transformer_v2.3.0",
+      "date": "Wed, 17 Mar 2021 16:12:19 GMT",
+      "comments": {
+        "minor": [
+          {
+            "comment": "Upgrade to PixiJS 6"
+          }
+        ],
+        "dependency": [
+          {
+            "comment": "Updating dependency \"@pixi-essentials/bounds\" from `~2.0.1` to `~2.1.0`"
+          },
+          {
+            "comment": "Updating dependency \"@pixi-essentials/object-pool\" from `~0.0.5` to `~0.1.0`"
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.2.5",
+      "tag": "@pixi-essentials/transformer_v2.2.5",
+      "date": "Sat, 27 Feb 2021 19:23:00 GMT",
+      "comments": {}
+    },
+    {
+      "version": "2.2.4",
+      "tag": "@pixi-essentials/transformer_v2.2.4",
+      "date": "Sun, 10 Jan 2021 19:40:19 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Fix box rotation interference with translation (dragging) when the group was sufficiently small. Also, fixed handle positioning problems."
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.2.3",
+      "tag": "@pixi-essentials/transformer_v2.2.3",
+      "date": "Thu, 31 Dec 2020 22:56:47 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Add lazyMode"
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.2.2",
+      "tag": "@pixi-essentials/transformer_v2.2.2",
+      "date": "Sat, 05 Dec 2020 21:58:39 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Made boxScaling handle higher priority than boxRotation handles. Also, the outer tolerance of boxScaling handles was increased by 50% to account for long arrow cursors. These fix the problem where the object would rotate instead of scale at tiny sizes."
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.2.1",
+      "tag": "@pixi-essentials/transformer_v2.2.1",
+      "date": "Thu, 17 Sep 2020 19:03:40 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Adds cursors for box-scaling by making the box-scaling regions interactive"
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.2.0",
+      "tag": "@pixi-essentials/transformer_v2.2.0",
+      "date": "Thu, 17 Sep 2020 18:23:47 GMT",
+      "comments": {
+        "minor": [
+          {
+            "comment": "Box-rotation feature added"
+          }
+        ],
+        "dependency": [
+          {
+            "comment": "Updating dependency \"@pixi-essentials/bounds\" from `~2.0.0` to `~2.0.1`"
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.1.4",
+      "tag": "@pixi-essentials/transformer_v2.1.4",
+      "date": "Wed, 16 Sep 2020 16:09:33 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Rebuild @pixi-essentials/transformer 😅"
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.1.3",
+      "tag": "@pixi-essentials/transformer_v2.1.3",
+      "date": "Wed, 16 Sep 2020 15:53:04 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Make box-scaling work even with scaleEnabled = false."
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.1.1",
+      "tag": "@pixi-essentials/transformer_v2.1.1",
+      "date": "Sat, 12 Sep 2020 16:36:52 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Patch to capture box-scaling even when translateEnabled=false"
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.1.0",
+      "tag": "@pixi-essentials/transformer_v2.1.0",
+      "date": "Sat, 12 Sep 2020 15:13:14 GMT",
+      "comments": {
+        "minor": [
+          {
+            "comment": "Box scaling feature added - allow user to scale the object by dragging the bounding-box edges"
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.0.13",
+      "tag": "@pixi-essentials/transformer_v2.0.13",
+      "date": "Wed, 02 Sep 2020 16:11:04 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Prevent Transformer from capturing interaction events when translateEnabled = false. Skip redrawing the Transformer when it is not visible or renderable."
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.0.12",
+      "tag": "@pixi-essentials/transformer_v2.0.12",
+      "date": "Sun, 30 Aug 2020 19:24:19 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "commitGroup when translation is done! This fixes the problem where transformcommit was not fired after the user dragged the transformer!"
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.0.11",
+      "tag": "@pixi-essentials/transformer_v2.0.11",
+      "date": "Tue, 25 Aug 2020 14:04:16 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Patch flipping behaviour when both x,y axes are flipped"
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.0.10",
+      "tag": "@pixi-essentials/transformer_v2.0.10",
+      "date": "Mon, 24 Aug 2020 20:29:11 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Patch handle swapping correctly when flipping along x-axis using a non-middle handles."
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.0.8",
+      "tag": "@pixi-essentials/transformer_v2.0.8",
+      "date": "Mon, 24 Aug 2020 19:21:37 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Remove console.log() statement in scaleGroup()"
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.0.7",
+      "tag": "@pixi-essentials/transformer_v2.0.7",
+      "date": "Mon, 24 Aug 2020 19:11:36 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Fix bugs with negative scaling (flipping), clear transformer handles when redrawing, do not allow a scaling factor of 0."
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.0.6",
+      "tag": "@pixi-essentials/transformer_v2.0.6",
+      "date": "Sun, 23 Aug 2020 16:15:49 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Patch stuttering problem occuring due to delayed calculation of handle positions."
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.0.5",
+      "tag": "@pixi-essentials/transformer_v2.0.5",
+      "date": "Thu, 20 Aug 2020 15:34:06 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Add transformType, getGroupBounds APIs"
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.0.4",
+      "tag": "@pixi-essentials/transformer_v2.0.4",
+      "date": "Wed, 19 Aug 2020 15:31:07 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "transformcommit event"
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.0.3",
+      "tag": "@pixi-essentials/transformer_v2.0.3",
+      "date": "Mon, 17 Aug 2020 20:24:17 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Support for projection-transforms, and placement inside scaled/rotated containers."
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.0.2",
+      "tag": "@pixi-essentials/transformer_v2.0.2",
+      "date": "Sun, 16 Aug 2020 19:35:37 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Refactored documentation & event handling, added group translation, options for enabling/disabling specific handles, **skew** transformation, rotation/skew snapping, transformer-handles will redraw on style change."
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.0.1",
+      "tag": "@pixi-essentials/transformer_v2.0.1",
+      "date": "Sat, 15 Aug 2020 22:03:46 GMT",
+      "comments": {
+        "patch": [
+          {
+            "comment": "Added handleStyle, wireframeStyle getters/setters"
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.0.0",
+      "tag": "@pixi-essentials/transformer_v2.0.0",
+      "date": "Sat, 15 Aug 2020 20:26:58 GMT",
+      "comments": {
+        "major": [
+          {
+            "comment": "y"
+          }
+        ],
+        "patch": [
+          {
+            "comment": "Fixed UMD builds"
+          }
+        ],
+        "dependency": [
+          {
+            "comment": "Updating dependency \"@pixi-essentials/bounds\" from `~1.0.0` to `~2.0.0`"
+          },
+          {
+            "comment": "Updating dependency \"@pixi-essentials/object-pool\" from `~0.0.4` to `~0.0.5`"
+          }
+        ]
+      }
+    }
+  ]
+}
